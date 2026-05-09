@@ -32,3 +32,7 @@ The project will be successful if:
 4. Make changes
 5. Open Pull Request
 6. Merge after review
+
+## Additional Notes
+
+This update was made through a feature branch to practice pull request workflows.
